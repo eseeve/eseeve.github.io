@@ -14,7 +14,7 @@ const App = () => {
           <img src={portrait} alt="Portrait" width={400} />
           <div className="text-3xl font-semibold text-center">Elias Seeve</div>
           <div className="text-center">
-            Full Stack Developer, Climber, Vinyl Collector, Book Lover
+            Full Stack Developer
           </div>
         </div>
         <div className="flex flex-col justify-center w-80 ">
@@ -33,7 +33,7 @@ const App = () => {
               <img className="mt-4" src={wapiceLogo} alt="Wapice Logo" />
             </a>
           </div>
-          <div>Software Developer - Full Stack developer, 2022 - Present</div>
+          <div>Software Designer - Full Stack developer, 2022 - Present</div>
           <Skills />
         </div>
       </div>
